@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="도서출판 책과나무">
+<meta property="og:url" content="https://suenoh0304.github.io/IronTiger/">
+<meta property="og:title" content="열심히 하는데 왜 최상위권이 아닐까">
+<meta property="og:description" content="「한 권으로 만나는 강남 8학군 공부와 대입 전략」">
+<meta property="og:image" content="https://suenoh0304.github.io/IronTiger/thumb.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<title>열심히 하는데 왜 최상위권이 아닐까</title>
+<meta name="description" content="「한 권으로 만나는 강남 8학군 공부와 대입 전략」">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+/* VOICE occasion, calm and trustworthy: a teacher's book for students and parents
+   IDEA the book's own jacket: deep green board, mint lettering, a red pen check, rounded keyword pills
+   PICTURE the real cover, large, on the green band
+   COLOUR cover green #0e4b29, mint #dceed2, red check #e0392b as the one accent
+   TYPE Black Han Sans echoing the cover lettering + Noto Sans KR
+   LAYOUT phone: title, cover, facts stacked; laptop: title and facts left, cover right */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1a11);--ink:light-dark(#122017,#e9f3e4);--soft:light-dark(#4d5e52,#a9bfac);--red:light-dark(#0e4b29,#9fd9a9);--pink:light-dark(#e6f2df,#11261a);--line:light-dark(#bcd9b2,#2b4d36);--card:light-dark(#ffffff,#132218);--g:#0e4b29;--mint:#dceed2;--chk:#e0392b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:clamp(15px,3.9vw,18px)/1.75 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+h1,h2,h3{font-family:"Black Han Sans","Noto Sans KR",sans-serif;font-weight:400;line-height:1.2;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(22px,6.4vw,34px);margin-bottom:clamp(12px,3vw,18px)}
+h3{font-size:clamp(16px,4.4vw,19px)}
+p{margin:0 0 12px}
+a{color:var(--red)}
+.band{padding-block:clamp(32px,5vw,64px);padding-left:max(5vw,18px,env(safe-area-inset-left,0px));padding-right:max(5vw,18px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1080px;margin:0 auto}
+.hero{background:var(--g);color:var(--mint);position:relative}
+.hero h1{color:var(--mint)}
+.hero .sub{color:#fff}
+.hero .facts{border-color:#4f8a62}
+.hero .facts div{border-color:#2f6b45}
+.hero .facts dt{background:#0a3a1f;color:var(--mint);border-color:#2f6b45}
+.hero .facts dd{color:#fff}
+.hero .tag{border-color:var(--mint);color:var(--mint)}
+.hero .btn.main{background:var(--mint);color:var(--g);border-color:var(--mint)}
+.hero .btn.ghost{color:var(--mint);border-color:var(--mint)}
+.hero .btn:focus-visible{outline-color:#fff}
+.cov{display:block;width:100%;max-width:400px;margin:0 auto;height:auto;border-radius:3px;box-shadow:14px 16px 0 rgba(0,0,0,.28)}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.pills span{border:2.5px solid var(--g);background:#fff;color:#122017;border-radius:999px;padding:6px 14px;font-weight:700;font-size:15px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--red);color:var(--red);font-weight:700;font-size:14px;padding:4px 12px;border-radius:4px;margin-bottom:18px}
+.tag i{width:12px;height:12px;border-radius:50%;background:var(--chk);display:inline-block}
+.hero h1{font-size:clamp(30px,10.5vw,60px);line-height:1.1}
+.sub{font-weight:700;font-size:clamp(15px,4.4vw,21px);color:var(--red);margin:14px 0 22px}
+.facts{border:1.5px solid var(--red);border-radius:6px;overflow:hidden}
+.facts div{display:grid;grid-template-columns:6.5em minmax(0,1fr);border-top:1px solid var(--line)}
+.facts div:first-child{border-top:0}
+.facts dt{background:var(--pink);color:var(--red);font-weight:700;font-size:14px;padding:10px 12px;border-right:1px solid var(--line)}
+.facts dd{margin:0;padding:10px 14px;font-size:clamp(14px,3.8vw,16px)}
+.lead{font-size:17px;margin-top:20px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 20px;border-radius:6px;font:700 16px "Noto Sans KR",sans-serif;text-decoration:none;cursor:pointer;border:2px solid var(--red)}
+.btn.main{background:var(--red);color:var(--bg)}
+.btn.ghost{background:transparent;color:var(--red)}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.nav{position:sticky;top:0;z-index:4;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav div{display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,14px);max-width:1180px;margin:0 auto;scrollbar-width:none}
+.nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;font-weight:500;padding:8px 12px;border-radius:20px;border:1px solid var(--line);min-height:40px;display:inline-flex;align-items:center}
+.nav a:hover{border-color:var(--red);color:var(--red)}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:6px}
+.who li{list-style:none;display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border:1px solid var(--line);border-radius:6px;background:var(--card)}
+.who{padding:0;margin:0 0 22px}
+.bub{flex:none;width:24px;height:30px;border-radius:50%;border:1.5px solid var(--red);display:grid;place-items:center;font-size:12px;color:var(--red);font-weight:700;margin-top:1px}
+.bub.on{background:var(--red);border-color:var(--red);color:var(--bg)}
+.pinkband{background:var(--pink)}
+.toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
+.lec{background:var(--card);border:1.5px solid var(--red);border-radius:6px;overflow:hidden}
+.lec header{display:flex;gap:12px;align-items:baseline;padding:12px 16px;border-bottom:1px solid var(--line)}
+.lec b{flex:none;color:var(--bg);background:var(--red);font-size:14px;padding:2px 9px;border-radius:3px;white-space:nowrap}
+.lec h3{font-size:17px;line-height:1.35}
+.lec .s{font-size:14px;color:var(--red);font-weight:700;padding:10px 16px 0}
+.lec ol{margin:0;padding:6px 16px 14px 36px;font-size:clamp(14px,3.8vw,16px);line-height:1.6}
+.lec ol li{padding:3px 0}
+.lec .poem{font-size:13px;color:var(--soft);padding:0 16px 12px}
+.ends{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.ends span{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:8px 12px;font-size:clamp(14px,3.8vw,16px)}
+.txtw p{max-width:72ch}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.books{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.books span{font-size:14px;border:1px solid var(--line);border-radius:3px;padding:3px 8px}
+blockquote{margin:0;padding:22px 22px 20px;border:1.5px solid var(--red);border-radius:6px;background:var(--card);position:relative}
+blockquote p{font-weight:500;font-size:clamp(16px,4.4vw,19px);line-height:1.7}
+blockquote cite{font-style:normal;font-size:14px;color:var(--soft)}
+.mustread{margin-top:18px;font-size:clamp(16px,4.2vw,18px);font-weight:700;color:var(--red)}
+.rec{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:0;border:1.5px solid var(--red);border-radius:6px;overflow:hidden;margin:0;padding:0}
+.rec li{list-style:none;padding:12px 16px;border-bottom:1px solid var(--line);border-right:1px solid var(--line);background:var(--card)}
+.rec strong{display:block;font-size:17px}
+.rec small{font-size:14px;color:var(--soft)}
+.shops{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px;margin:16px 0}
+.shops a{display:flex;justify-content:space-between;align-items:center;min-height:56px;padding:12px 16px;border:1.5px solid var(--red);border-radius:6px;background:var(--card);color:var(--ink);text-decoration:none;font-weight:700}
+.shops a span{color:var(--red);font-size:14px;font-weight:500}
+.shops a:hover{background:var(--pink)}
+footer{border-top:2px solid var(--red);font-size:14px;color:var(--soft)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:6px;font-size:15px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
+#toast.show{opacity:1}
+.fill{animation:fill .5s ease-out both}
+@keyframes fill{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.fill{animation:none}}
+@media(max-width:760px){.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}.cov{max-width:min(78vw,340px)}.hero .pic{order:2}.hero .txt2{order:3}}
+@media(max-width:600px){.hero .wrap{gap:22px}.lec ol{padding-left:30px}blockquote{padding:18px 16px}}
+@media(max-width:380px){.facts div{grid-template-columns:minmax(0,1fr)}.facts dt{border-right:0;border-bottom:1px solid #2f6b45;padding:6px 12px}.btns .btn{flex:1 1 100%}.toc,.shops{gap:10px}}
+@media(min-width:761px) and (max-width:900px){.cov{max-width:320px}}
+img{max-width:100%;height:auto}
+</style>
+</head>
+<body>
+
+<section class="band hero">
+  <div class="wrap">
+    <div class="txt">
+      <span class="tag"><i></i>신간 소식</span>
+      <p class="sub" style="margin:0 0 14px">배철호 선생님이 집필한,<br>대입 준비 중·고등학생 필독서</p>
+      <h1>열심히 하는데<br>왜 최상위권이 아닐까</h1>
+      <p class="sub">한 권으로 만나는 강남 8학군 공부와 대입 전략</p>
+    </div>
+    <div class="pic">
+      <img class="cov" src="cover.jpg" width="900" height="1332" alt="『열심히 하는데 왜 최상위권이 아닐까』 표지. 배철호 지음, 책과나무">
+    </div>
+    <div class="txt2">
+      <dl class="facts">
+        <div><dt>1. 책 제목</dt><dd>『열심히 하는데 왜 최상위권이 아닐까』<br>「한 권으로 만나는 강남 8학군 공부와 대입 전략」</dd></div>
+        <div><dt>2. 지은이</dt><dd>배철호(서울 단대부고 국어교사, 교감, 교장)</dd></div>
+        <div><dt>3. 출판사</dt><dd>도서출판 「책과나무」<br>(홈페이지 <a href="https://www.booknamu.com" style="color:inherit">www.booknamu.com</a>)</dd></div>
+      </dl>
+      <div class="btns">
+        <a class="btn main" href="#buy">구입 방법 보기</a>
+        <a class="btn ghost" href="#toc">차례 보기</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<nav class="nav" aria-label="바로가기"><div>
+  <a href="#author">지은이 소개</a><a href="#about">중심내용</a><a href="#toc">차례</a><a href="#words">저자 후기</a><a href="#rec">추천</a><a href="#buy">구입 방법</a>
+</div></nav>
+
+<section class="band" id="author"><div class="wrap txtw">
+  <h2>4. 지은이 소개</h2>
+  <p>저자 배철호 선생님은 서울 강남 8학군 소재 고교에서 37년간 학생을 가르치고 지도하였습니다. 그 과정에서 책을 통해 학생들에게 도움을 주기 위해 글쓰기 교재, 논술 교재, 교양서적 등 여러 책을 썼습니다. 저자가 쓴 책으로는 글쓰기 교재 『창의적 사고와 글쓰기』, 『글쓰기 마당』을 직접 펴냈고, 글쓰기·논술 교사 연구동아리 선생님들과 『단단한 기본기를 다지는 글쓰기』, 『맥을 잡아가는 글쓰기』, 『단숨에 풀리는 논술』, 『논술의 입문과 실제』 등을 함께 펴냈습니다. 이 외에도 저자는 문예지와 신춘문예를 통해 등단하고 소설집 『추억의 노래』, 산문집 『내가 준 사랑은 얼마큼 자랐을까』, 『그래서 사랑하고 그래도 사랑한다』 등을 펴냈으며 현재 한국문인협회 작가로도 활동하고 있습니다. 아울러 책의 6강 대입 전략을 집필한 박종필 선생님은 현재 서울 강남 사립고 진로진학 책임 주무 교사로서 서울시는 물론 전국 중·고교 진로진학, 입시설명회 특강 강사로 왕성하게 활동하고 있는 현직 최고의 진학 전문가입니다.</p>
+</div></section>
+
+<section class="band pinkband" id="about"><div class="wrap txtw">
+  <h2>5. 책의 중심내용</h2>
+  <p>저자가 최근 5년간 준비하고 3년에 걸쳐 집필한 이 책의 중심내용은, 강남 8학군 최상위권 학생인 공신(공부의 신)들의 공부법입니다. 이 학생들은 자신만의 공부법을 중심으로 꾸준히 노력하여 대학입시 최고의 결과를 얻었습니다. 자신이 꿈꾸는 전공과 명문대 진학의 꿈과 목표를 이룬 학생들의 과목별 내신 공부와 수시 준비, 수능 공부법을 구체적으로 밝히고 제시합니다. 또 이들을 지도한 선생님들만의 과목별 공부법, 학교생활기록부 관리, 학교 수행평가 준비, 대입 면접은 물론, 사교육(학원) 활용 방법, 학부모의 자녀 뒷바라지 노하우(경험담), 아울러 공신들의 평소 학교생활과 가정생활 등 모두를 세세하게 보여 줍니다.</p>
+</div></section>
+
+<section class="band" id="toc"><div class="wrap">
+  <h2>6. 책의 차례(목차)</h2>
+  <div class="ends"><span>프롤로그: 힘든 공부, 날개를 달아 주기 위하여</span><span>이 책을 읽기 전에</span></div>
+  <div class="toc" id="lecs" style="margin-top:16px"></div>
+  <div class="ends"><span>우리의 봄날(교단 에세이): 아픔이, 기쁨이 되어 찾아올 때</span><span>에필로그: 과정을 즐길 수 없다면 목표에 도달할 수 없다</span></div>
+</div></section>
+
+<section class="band pinkband" id="words"><div class="wrap txtw">
+  <h2>7. 저자 후기</h2>
+  <p>최근 AI를 이용한 각종 시험 부정행위 논란은, 우리에게 진정한 땀과 노력에 대해 시사하는 바가 큽니다. 땀 흘려 노력하지 않고 부정한 방법으로 결과를 얻으려고 한다거나 공부법의 요령만 찾아 배우려는 학생이 아닌, 정말 성실하게 최선을 다하는데 성적이 생각만큼 오르지 않는 학생들에게만 튼튼한 날개를 달아 주고 싶습니다. 따라서 이 책을 읽는 여러분이 사전에 꼭 염두에 두어야 할 사항은 공부법을 무작정 따라 하는 것이 아니라, 스스로 학습에 적용하고 응용하여 나만의 공부법으로 발전시켜 나가기 위해 끊임없이 노력해 달라는 점입니다. 이 책은 땀 흘리고 노력한 만큼 성적이 오르지 않아 고민하는 학생 여러분을 위해 격려와 용기를 주고, 또 힘든 공부에 날개를 달아 주기 위해 발간되었습니다.</p>
+  <p class="mustread">결론적으로, 이 책은 현재 중학교와 고등학교에 재학 중인 학생의 ‘필독서’입니다.</p>
+  <blockquote>
+    <p>“합격생, 학부모, 선생님에게 직접 묻고 기록한 강남 8학군 최상위권 학생 대입 전략 수험서!<br>고등학교 학교생활기록부 효율적 준비와 관리부터 내신과 수능 공부법까지, 최상위권은 ‘이렇게’ 공부하고 ‘이렇게’ 생활했다!”</p>
+  </blockquote>
+  <p style="margin-top:14px">등 수시·정시 대비 공부와 전략 모두를 담고 있는 책입니다.</p>
+</div></section>
+
+<section class="band" id="rec"><div class="wrap">
+  <h2>8. 이 책을 추천하신 분</h2>
+  <ul class="rec" id="recs"></ul>
+</div></section>
+
+<section class="band pinkband" id="buy"><div class="wrap">
+  <h2>9. 책 구입 방법</h2>
+  <p>예스24, 알라딘, 교보문고, 영풍문고 등 온·오프라인 서점</p>
+  <div class="shops" id="shops"></div>
+  <div class="btns">
+    <a class="btn ghost" href="https://www.booknamu.com">출판사 책과나무 홈페이지</a>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  『열심히 하는데 왜 최상위권이 아닐까』 · 지은이 배철호 · 도서출판 책과나무 (www.booknamu.com)
+</div></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const TITLE='열심히 하는데 왜 최상위권이 아닐까';
+const lecs=[
+ ['1강','강남 8학군 최상위권 내신 과목별 공부법','내신 만점, 나만의 공부법',['국어 교과 공부법','수학 교과 공부법','영어 교과 공부법','사회 교과 공부법','과학 교과 공부법'],'①'],
+ ['2강','강남 8학군 최상위권 수능 영역별 공부법','수능 만점, 나만의 공부법',['국어 영역 공부법','수학 영역 공부법','영어 영역 공부법','사회탐구영역 통합사회 공부법','과학탐구영역 통합과학 공부법','제2외국어/한문 영역 공부법'],'②'],
+ ['3강','강남 8학군 최상위권 학교생활기록부 기록 관리','학교생활기록부, 나만의 관리법',['학교생활기록부 항목 집중 분석과 관리 꿀팁','대입에 대비하는 ‘나만의 학생부’ 십계명','대학이 주목하는 과세특 독서 활동·진로 활동 추천 도서','고등학교 내신 수행평가, 어떻게 준비할까'],'③'],
+ ['4강','강남 8학군 최상위권 학교생활 집중 탐구','학교생활, 나만의 관리법',['충실한 학교생활, 이래서 중요하다','피드백 학습, 학교 야자는 최고의 자기주도학습이다','공신은 중간·기말고사, 내신시험 준비 이렇게 했다'],'④'],
+ ['5강','강남 8학군 최상위권 가정생활 집중 탐구','가정생활, 나만의 관리법',['가정생활, 잘 먹고 잘 쉬는 재충전의 시간','주말과 방학 기간, 시간 활용이 중요하다','준비하고 관리하며 나만의 방법을 찾자','최상위권 학생·학부모 내신시험 멘탈 관리','입시·진로진학설명회 학부모 간 질의응답 사례'],'⑤'],
+ ['6강','강남 8학군 현직 입시 전문가와 미리 준비하는 대입 전략','박종필(단대부고) 선생님이 알려 주는 대입 전략',['고교학점제와 수능 체계 변화에 따른 새로운 대입 전략','수시 합격 사례로 살펴보는 학교생활과 전략'],'⑥'],
+ ['부록 1','대입 합격 전략','',['서울대 면접 사례 및 면접 준비 TIP','대입 면접 준비 요령 Q&A','수능 탐구영역 및 수상 실적 반영 Q&A','학교는 학교생활기록부 이렇게 관리한다','학교 수행평가 이렇게 이루어진다'],''],
+ ['부록 2','수능 만점 전략','',['대학수학능력시험 D-30 만점 전략','대학수학능력시험 D-1 만점 전략'],'']
+];
+const recs=[['이경호','서울 중동고 교장'],['문진욱','서울 중산고 교장'],['서정선','서울 세종고 교장'],['김주연','서울 풍문고 교장'],['김현일','서울 휘문고 교장'],['박승식','서울 대왕중 교장'],['안승희','서울 단대부중 교장'],['김소영','서울 숙명여중 교장'],['송화섭','서울 휘문중 교장']];
+const q=encodeURIComponent(TITLE);
+const shops=[['예스24','https://www.yes24.com/Product/Search?query='+q],['알라딘','https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&SearchWord='+q],['교보문고','https://search.kyobobook.co.kr/search?keyword='+q],['영풍문고','https://www.ypbooks.co.kr/search/search?query='+q]];
+
+const $=id=>document.getElementById(id);
+$('lecs').innerHTML=lecs.map(l=>`<article class="lec"><header><b>${l[0]}</b><h3>${l[1]}</h3></header>${l[2]?`<div class="s">${l[2]}</div>`:''}<ol>${l[3].map(x=>`<li>${x}</li>`).join('')}</ol>${l[4]?`<div class="poem">쉬는 시간 읽는 시 ${l[4]}</div>`:''}</article>`).join('');
+$('recs').innerHTML=recs.map(r=>`<li><strong>${r[0]}</strong><small>(${r[1]})</small></li>`).join('');
+$('shops').innerHTML=shops.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">${s[0]}<span>검색 결과 보기 →</span></a>`).join('');
+
+
+}
+</script>
+</body>
+</html>

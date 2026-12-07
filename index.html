@@ -101,6 +101,8 @@ blockquote cite{font-style:normal;font-size:14px;color:var(--soft)}
 .shops a{display:flex;justify-content:space-between;align-items:center;min-height:56px;padding:12px 16px;border:1.5px solid var(--red);border-radius:6px;background:var(--card);color:var(--ink);text-decoration:none;font-weight:700}
 .shops a span{color:var(--red);font-size:14px;font-weight:500}
 .shops a:hover{background:var(--pink)}
+.totop{display:flex;justify-content:center;margin:0 0 24px}
+.totop .btn{min-width:min(100%,280px)}
 footer{border-top:2px solid var(--red);font-size:14px;color:var(--soft)}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:6px;font-size:15px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
 #toast.show{opacity:1}
@@ -116,7 +118,7 @@ img{max-width:100%;height:auto}
 </head>
 <body>
 
-<section class="band hero">
+<section class="band hero" id="top">
   <div class="wrap">
     <div class="txt">
       <span class="tag"><i></i>신간 소식</span>
@@ -187,6 +189,7 @@ img{max-width:100%;height:auto}
 </div></section>
 
 <footer class="band"><div class="wrap">
+  <div class="totop"><a class="btn main" href="#top" id="totop">↑ 처음으로 돌아가기</a></div>
   『열심히 하는데 왜 최상위권이 아닐까』 · 지은이 배철호 · 도서출판 책과나무 (www.booknamu.com)
 </div></footer>
 <div id="toast" role="status" aria-live="polite"></div>
@@ -211,6 +214,7 @@ const shops=[['예스24','https://www.yes24.com/Product/Search?query='+q],['알�
 const $=id=>document.getElementById(id);
 $('lecs').innerHTML=lecs.map(l=>`<article class="lec"><header><b>${l[0]}</b><h3>${l[1]}</h3></header>${l[2]?`<div class="s">${l[2]}</div>`:''}<ol>${l[3].map(x=>`<li>${x}</li>`).join('')}</ol>${l[4]?`<div class="poem">쉬는 시간 읽는 시 ${l[4]}</div>`:''}</article>`).join('');
 $('recs').innerHTML=recs.map(r=>`<li><strong>${r[0]}</strong><small>(${r[1]})</small></li>`).join('');
+$('totop').addEventListener('click',e=>{e.preventDefault();window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
 $('shops').innerHTML=shops.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">${s[0]}<span>검색 결과 보기 →</span></a>`).join('');
 
 
